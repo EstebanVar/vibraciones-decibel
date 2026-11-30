@@ -9,7 +9,7 @@
 # --- Identificación -------------------------------------------------------
 name=Vibraciones Decibel
 version=2.1.1
-author=Esteban Vargas Carrera / Decibel
+author=Esteban Vargas Carrera - Decibel Soluciones
 email=esteban.vargas@decibel.cl
 
 # --- Compatibilidad -------------------------------------------------------
